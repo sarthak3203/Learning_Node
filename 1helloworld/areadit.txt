@@ -1,0 +1,1 @@
+this will be read asynchronously and the result will  not be returned or cannot be returned to any variable as this is asynchronous way, instead we will pass the function which will give error if any or print the result,

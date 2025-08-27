@@ -1,0 +1,3 @@
+First of all there is the schema, where we define the structure
+then using Schema we create model
+then using Model we do CRUD operations

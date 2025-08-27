@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat App</title>
+  </head>
+  <body>
+    <h1>Chatting</h1>
+
+    <input type="text" placeholder="Enter Something" id="messageInput" />
+    <button id="sendbtn">Send</button>
+    <div id="message"></div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <!--instaling web socket on frontend-->
+    <script>
+      const socket = io(); //this lines created a websocket connection
+
+      const sendbtn = document.getElementById("sendbtn");
+      const messageInput = document.getElementById("messageInput");
+      const allMessages = document.getElementById("message");
+
+      socket.on("message", (message) => {
+        //means whatever message you get from the server console log it
+        const p = document.createElement("p");
+        p.innerText = message;
+        allMessages.appendChild(p); //created a p tag and set its inner text to message and then append it to the div with id "message" so that it can display the msg
+      });
+
+      sendbtn.addEventListener("click", (e) => {
+        const message = messageInput.value;
+        socket.emit("user-message", message); //emit means send the message to server(in this case)
+      });
+    </script>
+  </body>
+</html>

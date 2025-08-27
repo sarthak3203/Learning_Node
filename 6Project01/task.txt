@@ -1,0 +1,19 @@
+REST API – JSON
+
+GET /users – List all users | done
+
+GET /users/1 – Get the user with ID 1  |done
+GET /users/2 – Get the user with ID 2  |done
+
+POST /users – Create new user
+
+PATCH /users/1 – Edit the user with ID 1
+
+DELETE /users/1 – Delete the User with ID 1
+
+
+We will just creates the routes for post patch delete, but they wont work currently
+
+POST,PATCH,DELETE requests are currently not possible as the browser by default send only get request, and for these post patch delete, we need a form which allow us to enter and submit the data
+
+we will test these put post patch etc request using POSTMAN

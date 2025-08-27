@@ -1,0 +1,1 @@
+this will be read and returned to the result variable as this is synchronous readingtest.txtthis content will be added to the readit file
