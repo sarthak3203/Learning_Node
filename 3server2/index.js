@@ -7,8 +7,8 @@ const myserver = http.createServer((req, res) => {
     const log = `${Date.now()}: ${req.url} new Request Recived\n`;
     const myurl=url.parse(req.url, true) //divides the req.url in different things and store the result in myurl variable
     //true means parse or divides the query parameters also
-
-    //console.log(myurl) //it gives all the details and parts of the url only
+    console.log(req.url)
+    console.log(myurl) //it gives all the details and parts of the url only
     fs.appendFile("log.txt", log, (err, data) => {
         switch (myurl.pathname) { //now this myurl.pathnmame takes out the pathname only and ignores other things like query parameter,etc
         //if we have used req.url only in switchcase then the switchcase wont work properly when there are other things in the url as well like query parameters,etc

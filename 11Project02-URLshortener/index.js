@@ -8,7 +8,7 @@ const PORT=8008;
 
 connectDB("mongodb://localhost:27017/short-url").then(()=>console.log("Connected to MongoDB"));
 
-app.use(express.json()) //it will parse the incoming request into body, send url from raw--> json
+app.use(express.json()) //it will parse the incoming request into body, send req from postman from raw--> json
 
 app.use("/url",URLrouter);
 

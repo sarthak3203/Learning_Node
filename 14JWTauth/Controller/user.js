@@ -21,7 +21,7 @@ async function handleUserLogin(req,res){
         })
     }
     const token = setUser(user); //get the token from setUser in token variable
-    res.cookie("uid",token ) //assign the token as the value of uid names cookie
+    res.cookie("uid",token ) //assign the token as the value of uid named cookie
     return res.redirect("/")
 }
 

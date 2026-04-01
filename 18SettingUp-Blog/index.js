@@ -17,7 +17,7 @@ mongoose
 app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
 app.use(checkForAuthenticationCookie("Token")); //passsing the name of our cookie
-app.use(express.static(path.resolve("./Public"))); //this middleware is necessary to access the user uploaded image inside the card
+app.use(express.static(path.resolve("./Public"))); //this middleware is necessary to access the user uploaded image inside the card coz express by default cannot access any static files like css js images etc until we tell it to use some folder as static folder
 
 app.set("view engine", "ejs");
 app.set("views", path.resolve("./Views"));

@@ -3,7 +3,7 @@ const fs = require("fs");//creating a log file which contains detail about every
 
 const myserver= http.createServer((req,res)=>{ //createserver used to create server
 
-    const log=`${Date.now()}: ${req.url} Request Recived`
+    const log=`${Date.now()}: ${req.url} Request Recived\n`
 
     fs.appendFile("log.txt", log, (err,data)=>{ //enter the log for each req in log.txt
         switch(req.url){

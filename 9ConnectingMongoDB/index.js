@@ -83,7 +83,7 @@ app.get("/users", async (req,res)=>{ //using async coz its non blocking request
 )
 
 app.get("/api/users", async (req, res) => {
-  const allDBUsers = await User.find({}); //await means the above function is returning the promise and ill wait until i get the response then only ill perform by further tasks like user.find, etc
+  const allDBUsers = await User.find({}); //await means the above function is returning the promise and ill wait until i get the response then only ill perform by further tasks 
   return res.json(allDBUsers);
 });
 
